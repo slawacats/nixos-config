@@ -68,6 +68,9 @@
     mission-center
     crosspipe
     cpu-x
+    typst
+    tinymist
+    # typstyle
     
     # --------- Screenshoters
     hyprshot
@@ -98,7 +101,7 @@
     yandex-music
     spotify
     alacritty
-    kitty
+    # kitty
     cool-retro-term
     tmux
     telegram-desktop
