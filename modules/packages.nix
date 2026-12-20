@@ -137,6 +137,7 @@
     firefox
     # qutebrowser # UNSECURE
     easyeffects
+    evince
 
     # --------- Dev
     rustc
