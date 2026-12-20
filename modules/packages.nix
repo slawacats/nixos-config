@@ -14,6 +14,12 @@
   programs.steam.enable = true;
   services.flatpak.enable = true;
 
+  programs.amnezia-vpn = {
+    enable = true;
+    # Optional: if you want to use a specific package variant
+    package = pkgs-unstable.amnezia-vpn; 
+  };
+
   fonts.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
   ];
@@ -137,6 +143,7 @@
     cargo
     # rustup
     rust-analyzer
+    rustfmt
     cargo-dist
     rustfmt
     zig
@@ -194,7 +201,7 @@
 
     # --------- Testing
   ] ++ (with pkgs-unstable; [
-    amnezia-vpn
+    # amnezia-vpn
     # graphite
   ]);
 }
