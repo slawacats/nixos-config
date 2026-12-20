@@ -26,6 +26,7 @@
 
   nixpkgs.config.permittedInsecurePackages = [
     "qtwebengine-5.15.19"
+    "cloud-hypervisor-53.1"
   ];
   
   environment.systemPackages = with pkgs; [
