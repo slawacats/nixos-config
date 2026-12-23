@@ -17,9 +17,19 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    zen-browser = {
+      url = "github:0xc000022070/zen-browser-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    helium = {
+      url = "github:schembriaiden/helium-browser-nix-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, yandex-browser, ... }@inputs: {
+  outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, yandex-browser, zen-browser, helium, ... }@inputs: {
     nixosConfigurations = {
       nixos-nd1 = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
@@ -33,6 +43,13 @@
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.users.nd1 = import ./home.nix;
+          }
+
+          {
+            environment.systemPackages = [
+              zen-browser.packages.x86_64-linux.default
+              helium.packages.x86_64-linux.default
+            ];
           }
         ];
         specialArgs = { inherit inputs;

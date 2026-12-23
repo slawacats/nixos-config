@@ -36,6 +36,7 @@
     kdePackages.kolourpaint
     kdePackages.kdeconnect-kde
     kdePackages.kdenlive
+    kdePackages.qtdeclarative
 
     # --------- TextEditors
     obsidian
@@ -201,6 +202,10 @@
     usbutils
 
     # --------- Testing
+    appflowy
+    logseq
+    quickshell
+    tokei
   ] ++ (with pkgs-unstable; [
     # amnezia-vpn
     # graphite
