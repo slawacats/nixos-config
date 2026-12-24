@@ -206,6 +206,7 @@
     logseq
     quickshell
     tokei
+    graphite
   ] ++ (with pkgs-unstable; [
     # amnezia-vpn
     # graphite
