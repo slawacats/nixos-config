@@ -39,7 +39,6 @@
     kdePackages.qtdeclarative
 
     # --------- TextEditors
-    obsidian
     vim
     neovim
     helix
@@ -116,7 +115,6 @@
     libreoffice
     # teamspeak6-client
     element-desktop
-    obs-studio
     virt-manager
     qemu 
     brave
@@ -130,7 +128,6 @@
     drawio
     blender
     kicad
-    figma-linux
     # penpot-desktop
     # repath-studio
     # graphite
