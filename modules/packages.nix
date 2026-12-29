@@ -3,6 +3,8 @@
 {
   nixpkgs.config.allowUnfree = true;
 
+  services.gvfs.enable = true;
+
   services.gnome.gnome-keyring.enable = true;
   # programs.seahorse.enable = true; # Графический менеджер ключей (полезно для отладки)
   # Активируем gcr-ssh-agent (компонент gnome-keyring для SSH)
@@ -150,6 +152,7 @@
     clang
     clang-tools
     gnumake
+    cmake
     git
     jdk21
     maven
@@ -207,5 +210,6 @@
   ] ++ (with pkgs-unstable; [
     # amnezia-vpn
     # graphite
+    luciole
   ]);
 }
